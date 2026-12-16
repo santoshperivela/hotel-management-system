@@ -1,13 +1,13 @@
 # Hotel Management System
 
-A desktop-based Hotel Management System built with Java 17 and JavaFX.
+A desktop-based hotel management application built with **Java 17**, **JavaFX**, and **Maven**.
 
 ## Features
 
-- Role-based owner and staff authentication
-- Room directory and room status management
+- Owner and staff login
+- Room directory and room-status management
 - Customer management
-- Room booking and checkout workflows
+- Room booking and checkout
 - Revenue and occupancy analytics
 - Activity logging and local data persistence
 
@@ -17,29 +17,53 @@ A desktop-based Hotel Management System built with Java 17 and JavaFX.
 - JavaFX
 - Maven
 
+## Prerequisites
+
+- JDK 17
+- Apache Maven 3.9+
+- Windows, macOS, or Linux
+
 ## Run Locally
 
-1. Install JDK 17 and Apache Maven.
-2. Download and extract the source bundle attached in this repository: `hotel-management-system-source.zip`.
-3. Open the extracted project directory containing `pom.xml`.
-4. Configure the owner password in PowerShell:
+1. Clone this repository.
+2. Open a terminal in the project root (the directory containing `pom.xml`).
+3. Set the owner password as an environment variable. In PowerShell:
 
    ```powershell
    $env:HOTEL_OWNER_PASSWORD = Read-Host "Enter owner password"
    ```
 
-5. Start the application:
+4. Run the application:
 
    ```powershell
    mvn clean javafx:run
    ```
 
+## Project Structure
+
+```text
+src/
+  main/
+    java/com/hotel/app/
+      controllers/
+      fx/
+      models/
+      services/
+      ui/
+      utils/
+    resources/fxml/
+pom.xml
+.env.example
+.gitignore
+README.md
+```
+
 ## Verification
 
-The project compiled successfully with JDK 17 and Maven 3.10.3, and the JavaFX login window and owner dashboard were launched during local verification.
+The project compiled with JDK 17 and Maven 3.10.3. The JavaFX login window and owner dashboard were also launched locally.
 
-## Notes
+## Security and Project Notes
 
-- Runtime data and generated build output are excluded from the source bundle.
-- Set credentials through environment variables. Do not commit real passwords or local data files.
-- This is an academic portfolio project, not a production hotel booking system.
+- Do not commit real passwords, API keys, personal data, or runtime data files.
+- Configure credentials through environment variables.
+- This is an academic portfolio project and is not represented as a production-ready hotel system.
