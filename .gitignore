@@ -1,0 +1,23 @@
+# Java / Maven build output
+target/
+bin/
+out/
+*.class
+
+# Local application data and logs
+*.ser
+*.dat
+*.log
+error_log.txt
+out.txt
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*
+!.env.example
